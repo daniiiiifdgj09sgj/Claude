@@ -1,6 +1,6 @@
 # Hierro
 
-Diario de entreno para Android: rutina de 4 días con prioridad en torso, registro de series con + y −, calentamiento automático, cambio de ejercicio, récords, informe semanal con comparativas, carreras y peso corporal.
+Diario de entreno para Android: rutina torso/pierna de 4 días, objetivo de peso y cintura, proteína y pasos diarios, copia de seguridad, registro de series con + y −, calentamiento automático, cambio de ejercicio, récords, informe semanal con comparativas, carreras y peso corporal.
 
 ## Descargar el APK
 
